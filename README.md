@@ -3,7 +3,8 @@
 **Latest Update:** 
 <br>
 
-Restarting Full Udemy Course - October 27th, 2026 & planning on completing within a month
+Restarting Full Udemy Course - October 27th, 2026 & planning on completing within a month - Got sidetracked with family stuff <br>
+Restarting Full Udemy Course - January 1st, 2027 & planning on completing within a month if possible :)
 
 <hr>
 
@@ -33,6 +34,5 @@ Restarting Full Udemy Course - October 27th, 2026 & planning on completing withi
 
 
 <hr>
-
 <br>
 
